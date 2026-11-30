@@ -34,7 +34,7 @@ It ends with a summary: **"Your school can likely see: …"** and **"Not detecte
 Needs macOS 13 or later and the Xcode Command Line Tools (`xcode-select --install`).
 
 ```bash
-git clone https://github.com/<your-username>/school-monitor-check.git
+git clone https://github.com/Sicle84/school-monitor-check.git
 cd school-monitor-check
 ./build.sh
 open "build/School Monitor Check.app"
